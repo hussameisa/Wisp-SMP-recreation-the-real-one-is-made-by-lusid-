@@ -1,0 +1,23 @@
+# Wisp SMP Final Configuration
+lives:
+  starting-lives: 3
+  max-lives: 5
+  elimination-mode: "SPECTATOR"
+  glyphs:
+    cyan: "\uE001"
+    crimson: "\uE002"
+    gold: "\uE003"
+    emerald: "\uE004"
+    amethyst: "\uE005"
+    shadow: "\uE006"
+    empty: "\uE007"
+
+restrictor:
+  placed-radius: 25.0
+  sky-red-color: true
+
+dimension:
+  port-world-name: "wisp_port"
+  infinite-world-name: "infinite"
+  death-flower-name: "death_flower"
+  white-flower-name: "white_flower"

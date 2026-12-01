@@ -1,0 +1,17 @@
+name: WispSMPCore
+version: 10.0.0-FINAL
+main: com.wispsmp.core.WispSMPPlugin
+api-version: '1.21'
+author: GeminiArchitect
+description: Ultimate Wisp SMP Core with Throw-to-Revive Eye of Revival, Random Lives (1-3), and Multi-Dimension Flow.
+commands:
+  wisp:
+    description: Main Wisp SMP admin and utility command
+    usage: /wisp <give|lives|color|pedestal|port|book|reload>
+    permission: wispsmp.admin
+  twins:
+    description: Link or unlink Conjoined Twins
+    usage: /twins <link|unlink> [player]
+  restrictorgui:
+    description: Open the Restrictor management GUI
+    usage: /restrictorgui
